@@ -1,0 +1,21 @@
+name: geoadditive-ns
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - numpy>=2.1
+  - scipy>=1.14
+  - pandas>=2.2
+  - suitesparse>=7.4
+  - scikit-sparse=0.5.0
+  - shapely>=2.0
+  - geopandas>=1.0
+  - pyogrio
+  - pyproj
+  - matplotlib-base
+  - tqdm
+  - pytest
+  - pip
+  - pip:
+      - dynesty==3.2.0
