@@ -1,0 +1,2 @@
+"family","use_offset","E_min","E_max","binom_size","beta0","beta1","beta2","tau2","tau_f2","anisotropy","epsilon","n_row","n_col","n_knots","spline_degree","scale_rw2","n_nonlinear"
+"poisson",TRUE,1,10,NA,0,0.35,0.3,0.5,0.4,1.6,1e-10,25,30,25,3,TRUE,1
